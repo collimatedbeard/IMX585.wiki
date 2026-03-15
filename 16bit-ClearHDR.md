@@ -2,7 +2,7 @@
 
 ## Warning: Work in progress!
 
-This is companion guide to the video [YT link](https://www.youtube.com/@collimatedbeard). 
+This is companion guide to the video [YT link](https://youtu.be/CmViv5qjHJ4). 
 
 This guide should be kept up to date since videos on YouTube can't be easily maintained. However, feel free to refer to video since some things are much easier to understand that way.
 
